@@ -1,38 +1,39 @@
 "use client";
 
 import { FaCode, FaCloud, FaCogs, FaDatabase, FaBrain, FaServer, FaLayerGroup } from "react-icons/fa";
+import Certificates from "@/components/certificates";
 
 export default function About() {
   const skills = [
     {
-      category: "Languages",
-      icon: <FaCode className="text-[var(--theme-primary)]" />,
-      items: ["Python", "JavaScript", "TypeScript"],
+      category: "Conversational AI & CCAI",
+      icon: <FaBrain className="text-[var(--theme-primary)]" />,
+      items: ["CXAS", "Dialogflow CX", "CCAI Platform", "CX Insights", "CX Agent Studio", "Generative Playbooks", "Voice Agents", "NLU Tuning", "Gemini Voice Models"],
     },
     {
-      category: "Frameworks",
+      category: "LLM & GenAI",
       icon: <FaCogs className="text-[var(--theme-secondary)]" />,
-      items: ["FastAPI", "Django", "React", "Node.js", "Chakra UI"],
-    },
-    {
-      category: "Databases",
-      icon: <FaDatabase className="text-[var(--theme-accent)]" />,
-      items: ["MongoDB", "PostgreSQL", "Redis"],
+      items: ["Azure OpenAI (GPT-4)", "OpenAI API", "LangChain", "LangGraph", "LlamaIndex", "Google ADK", "RAG", "AI Agents", "Agentic Workflows", "Tool/Function Calling", "Prompt Engineering", "RAGAS", "Semantic Search", "NLP"],
     },
     {
       category: "Cloud & DevOps",
       icon: <FaCloud className="text-[var(--theme-warning)]" />,
-      items: ["Azure", "Docker", "CI/CD", "Nginx", "Kubernetes"],
+      items: ["Google Cloud Platform", "Azure AI Foundry", "Azure Bot Service", "Azure AI Search", "Azure DevOps", "Docker", "CI/CD", "GitHub Actions", "Nginx"],
     },
     {
-      category: "Architecture",
+      category: "Backend & APIs",
+      icon: <FaCode className="text-[var(--theme-primary)]" />,
+      items: ["Python", "FastAPI", "Django", "Node.js", "REST APIs", "Webhooks", "WebSockets", "Celery", "Redis", "Microservices", "XML"],
+    },
+    {
+      category: "Observability",
       icon: <FaServer className="text-[var(--theme-secondary)]" />,
-      items: ["Microservices", "REST APIs", "Event-Driven", "WebSockets"],
+      items: ["Grafana", "Prometheus", "Loki", "Tempo", "OpenTelemetry", "LangSmith", "Azure Monitor"],
     },
     {
-      category: "AI & ML",
-      icon: <FaBrain className="text-[var(--theme-primary)]" />,
-      items: ["LLM Integration", "Prompt Engineering", "NLP", "OpenAI API"],
+      category: "Databases & Frontend",
+      icon: <FaDatabase className="text-[var(--theme-accent)]" />,
+      items: ["PostgreSQL", "MongoDB", "Redis", "pgvector", "FAISS", "Chroma", "React", "TypeScript", "JavaScript"],
     },
   ];
 
@@ -74,7 +75,7 @@ export default function About() {
           About Me
         </h2>
         <p className="text-[var(--theme-text-muted)] max-w-2xl mx-auto">
-          Building scalable systems, automating workflows, and shipping production-ready solutions.
+          AI Engineer with 3+ years of production experience building conversational AI, real-time voice agents, RAG pipelines, and agentic workflows on Google Cloud and Azure OpenAI. Shipped 40+ chatbots and AI systems handling 10,000+ daily interactions at sub-300ms p95 latency, led a 4-engineer team, and saved 780+ manual hours per year.
         </p>
       </div>
 
@@ -103,7 +104,7 @@ export default function About() {
               <div className="flex">
                 <span className="text-[var(--theme-text-dim)] w-6">2</span>
                 <span className="text-[var(--theme-text)] ml-4">focus:</span>
-                <span className="text-[#a5d6ff] ml-2">"Full Stack + AI Engineering"</span>
+                <span className="text-[#a5d6ff] ml-2">"Conversational AI & Voice Agents"</span>
                 <span className="text-[var(--theme-text)]">,</span>
               </div>
               <div className="flex">
@@ -213,6 +214,8 @@ export default function About() {
         </div>
 
       </div>
+
+      <Certificates />
     </section>
   );
 }

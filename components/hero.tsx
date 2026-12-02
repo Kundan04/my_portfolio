@@ -10,10 +10,9 @@ interface HeroProps {
 
 export default function Hero({ setActiveSection }: HeroProps) {
   const roles = [
-    "Full Stack Developer",
-    "Backend Architect",
-    "AI/LLM Engineer",
-    "DevOps Enthusiast",
+    "Senior Conversational AI Engineer",
+    "Voice Agents & CCAI Platforms",
+    "Generative AI & Agentic Workflows",
   ];
 
   const [currentRole, setCurrentRole] = useState("");
@@ -102,7 +101,7 @@ export default function Hero({ setActiveSection }: HeroProps) {
 
         {/* Tech Stack Badges */}
         <div className="flex flex-wrap gap-2 justify-center md:justify-start">
-          {["Python", "FastAPI", "React", "TypeScript", "Azure", "LLMs"].map((tech) => (
+          {["Google Cloud", "CCAI", "Dialogflow CX", "Voice AI", "RAG", "Agentic AI"].map((tech) => (
             <span key={tech} className="code-tag">
               {tech}
             </span>
@@ -111,9 +110,7 @@ export default function Hero({ setActiveSection }: HeroProps) {
 
         {/* Description */}
         <p className="text-[var(--theme-text-muted)] leading-relaxed max-w-lg">
-          I build high-performance backend systems, automate complex workflows,
-          and ship AI-powered solutions that scale. Passionate about clean architecture,
-          developer experience, and turning ideas into production-ready products.
+          I build conversational AI, real-time voice agents, RAG pipelines, and agentic workflows on Google Cloud and Azure OpenAI. My production systems have handled 10,000+ daily interactions at sub-300ms p95 latency.
         </p>
 
         {/* CTA Buttons */}

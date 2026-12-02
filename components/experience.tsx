@@ -5,6 +5,47 @@ import { FaTerminal, FaRocket, FaBolt, FaChartLine } from "react-icons/fa";
 export default function Experience() {
   const experiences = [
     {
+      role: "Senior Conversational AI Engineer – GCP / CCAI",
+      company: "Quantiphi",
+      period: "May 2026 – Present",
+      location: "Mumbai",
+      summary: "Building and optimizing enterprise voice agents on Google Cloud's CCAI platform.",
+      highlights: [
+        {
+          category: "Voice Agent Migration",
+          icon: <FaRocket className="text-[var(--theme-primary)]" />,
+          items: [
+            { text: "Migrated an enterprise voicebot from Dialogflow CX to CXAS on GCP", metric: null },
+            { text: "Built a voice subagent from scratch, mapping multi-turn flows, intents, routing, and state logic", metric: null },
+            { text: "Supported teammates' subagents to speed up team delivery", metric: null },
+          ],
+        },
+        {
+          category: "Integrations & Delivery",
+          icon: <FaTerminal className="text-[var(--theme-accent)]" />,
+          items: [
+            { text: "Built Python webhooks for multiple voice subagents", metric: null },
+            { text: "Configured bot behaviors with XML and delivered versioned deployments through GitHub", metric: null },
+          ],
+        },
+        {
+          category: "NLU Optimization",
+          icon: <FaChartLine className="text-[var(--theme-warning)]" />,
+          items: [
+            { text: "Tuned NLU models using CX Insights call logs and KPIs to reduce caller drop-offs and improve intent recognition", metric: null },
+          ],
+        },
+        {
+          category: "Agentic AI Upskilling",
+          icon: <FaBolt className="text-[var(--theme-secondary)]" />,
+          items: [
+            { text: "Completed the organization's Agentic AI program: build, orchestrate, and evaluate", metric: null },
+            { text: "Completed Google Cloud Associate Cloud Engineer learning activities; pursuing LangChain Agent Engineer certification", metric: null },
+          ],
+        },
+      ],
+    },
+    {
       role: "Software Ninja",
       company: "Assesshub",
       period: "Jul 2023 – Present",

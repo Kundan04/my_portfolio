@@ -8,9 +8,9 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist-sans" })
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" })
 
 export const metadata: Metadata = {
-  title: "Kundan Badhe | Full Stack Developer & AI Engineer",
+  title: "Kundan Badhe | Senior Conversational AI Engineer",
   description:
-    "Full Stack Developer specializing in FastAPI, React, Azure, and AI/LLM integrations. Building scalable backend systems and automation solutions.",
+    "AI Engineer with 3+ years of experience building conversational AI, real-time voice agents, RAG pipelines, and agentic workflows on Google Cloud and Azure OpenAI.",
   keywords: [
     "Full Stack Developer",
     "Backend Engineer",
@@ -19,6 +19,10 @@ export const metadata: Metadata = {
     "Python",
     "Azure",
     "AI Engineer",
+    "Conversational AI",
+    "Voice Agents",
+    "Google Cloud",
+    "CCAI",
     "LLM",
     "TypeScript",
     "Node.js",
@@ -31,15 +35,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://kundan.is-a.dev",
     siteName: "Kundan Badhe Portfolio",
-    title: "Kundan Badhe | Full Stack Developer & AI Engineer",
+    title: "Kundan Badhe | Senior Conversational AI Engineer",
     description:
-      "Full Stack Developer specializing in FastAPI, React, Azure, and AI/LLM integrations.",
+      "AI Engineer building conversational AI, voice agents, RAG pipelines, and agentic workflows on Google Cloud and Azure OpenAI.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kundan Badhe | Full Stack Developer & AI Engineer",
+    title: "Kundan Badhe | Senior Conversational AI Engineer",
     description:
-      "Full Stack Developer specializing in FastAPI, React, Azure, and AI/LLM integrations.",
+      "AI Engineer building conversational AI, voice agents, RAG pipelines, and agentic workflows on Google Cloud and Azure OpenAI.",
   },
   robots: {
     index: true,
