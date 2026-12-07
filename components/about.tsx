@@ -8,22 +8,22 @@ export default function About() {
     {
       category: "Conversational AI & CCAI",
       icon: <FaBrain className="text-[var(--theme-primary)]" />,
-      items: ["CXAS", "Dialogflow CX", "CCAI Platform", "CX Insights", "CX Agent Studio", "Generative Playbooks", "Voice Agents", "NLU Tuning", "Gemini Voice Models"],
+      items: ["CXAS", "Dialogflow CX", "CCAI Platform", "CX Insights", "Gemini Voice Models", "Vertex AI", "NLU"],
     },
     {
       category: "LLM & GenAI",
       icon: <FaCogs className="text-[var(--theme-secondary)]" />,
-      items: ["Azure OpenAI (GPT-4)", "OpenAI API", "LangChain", "LangGraph", "LlamaIndex", "Google ADK", "RAG", "AI Agents", "Agentic Workflows", "Tool/Function Calling", "Prompt Engineering", "RAGAS", "Semantic Search", "NLP"],
+      items: ["Azure OpenAI (GPT-4)", "OpenAI API", "LangChain", "LangGraph", "LlamaIndex", "Google ADK", "RAG", "Embeddings", "Vector Databases", "AI Agents", "Agentic Workflows", "Tool/Function Calling", "Prompt Engineering", "LLM Evaluation (RAGAS)"],
     },
     {
       category: "Cloud & DevOps",
       icon: <FaCloud className="text-[var(--theme-warning)]" />,
-      items: ["Google Cloud Platform", "Azure AI Foundry", "Azure Bot Service", "Azure AI Search", "Azure DevOps", "Docker", "CI/CD", "GitHub Actions", "Nginx"],
+      items: ["Google Cloud Platform (GCP)", "Microsoft Azure", "Azure AI Foundry", "Azure Bot Service", "Azure AI Search", "Azure DevOps", "Docker", "CI/CD Pipelines", "GitHub Actions", "Nginx"],
     },
     {
       category: "Backend & APIs",
-      icon: <FaCode className="text-[var(--theme-primary)]" />,
-      items: ["Python", "FastAPI", "Django", "Node.js", "REST APIs", "Webhooks", "WebSockets", "Celery", "Redis", "Microservices", "XML"],
+      icon: <FaServer className="text-[var(--theme-primary)]" />,
+      items: ["Python", "FastAPI", "REST APIs", "Webhooks", "WebSockets", "Celery", "Redis", "Microservices", "XML"],
     },
     {
       category: "Observability",
@@ -31,9 +31,14 @@ export default function About() {
       items: ["Grafana", "Prometheus", "Loki", "Tempo", "OpenTelemetry", "LangSmith", "Azure Monitor"],
     },
     {
-      category: "Databases & Frontend",
+      category: "Databases",
       icon: <FaDatabase className="text-[var(--theme-accent)]" />,
-      items: ["PostgreSQL", "MongoDB", "Redis", "pgvector", "FAISS", "Chroma", "React", "TypeScript", "JavaScript"],
+      items: ["PostgreSQL", "MongoDB", "Redis", "pgvector"],
+    },
+    {
+      category: "Frontend",
+      icon: <FaCode className="text-[var(--theme-primary)]" />,
+      items: ["React", "TypeScript", "JavaScript"],
     },
   ];
 
