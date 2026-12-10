@@ -123,44 +123,68 @@ export default function Certificates() {
   ];
 
   return (
-    <details className="group rounded-xl border border-[var(--theme-border)] bg-[var(--theme-bg)]">
-      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 text-[var(--theme-text)] marker:content-none">
-        <span>
-          <span className="block font-semibold">Google Cloud Skills Boost Courses</span>
-          <span className="mt-1 block text-sm text-[var(--theme-text-muted)]">
-            {courses.length} verified badges · Expand to view titles, issue dates, and links
+    <div className="space-y-4">
+      <article className="flex flex-col gap-4 rounded-xl border border-[var(--theme-primary)]/30 bg-[var(--theme-bg-secondary)] p-5 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <span className="mb-2 inline-flex rounded-full border border-[var(--theme-primary)]/30 bg-[var(--theme-primary)]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[var(--theme-primary)]">
+            Certification
           </span>
-        </span>
-        <span className="shrink-0 rounded-md border border-[var(--theme-border)] px-3 py-1 font-mono text-sm text-[var(--theme-primary)] group-open:hidden">
-          + View
-        </span>
-        <span className="hidden shrink-0 rounded-md border border-[var(--theme-border)] px-3 py-1 font-mono text-sm text-[var(--theme-primary)] group-open:inline">
-          − Hide
-        </span>
-      </summary>
-      <div className="grid gap-3 border-t border-[var(--theme-border)] p-5 sm:grid-cols-2 lg:grid-cols-3">
-        {courses.map((course) => (
-          <article
-            key={course.link}
-            className="flex flex-col justify-between gap-4 rounded-lg border border-[var(--theme-border)] bg-[var(--theme-bg-secondary)] p-4"
-          >
-            <div>
-              <h3 className="font-semibold text-[var(--theme-text)]">{course.title}</h3>
-              <p className="mt-2 text-sm text-[var(--theme-text-muted)]">
-                Issued by Google Cloud Skills Boost · {course.date}
-              </p>
-            </div>
-            <a
-              href={course.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-fit text-sm font-medium text-[var(--theme-primary)] hover:underline"
+          <h3 className="text-lg font-semibold text-[var(--theme-text)]">
+            Associate Cloud Engineer
+          </h3>
+          <p className="mt-1 text-sm text-[var(--theme-text-muted)]">
+            Issued by Google Cloud · December 2026
+          </p>
+        </div>
+        <a
+          href="https://www.credly.com/badges/2c4d1704-01b8-4177-8a73-38eadaa20dde/public_url"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-fit shrink-0 rounded-md border border-[var(--theme-primary)] px-4 py-2 text-sm font-medium text-[var(--theme-primary)] transition-colors hover:bg-[var(--theme-primary)] hover:text-[var(--theme-bg)]"
+        >
+          View credential →
+        </a>
+      </article>
+
+      <details className="group rounded-xl border border-[var(--theme-border)] bg-[var(--theme-bg)]">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 text-[var(--theme-text)] marker:content-none">
+          <span>
+            <span className="block font-semibold">Google Cloud Skills Boost Badges</span>
+            <span className="mt-1 block text-sm text-[var(--theme-text-muted)]">
+              {courses.length} verified badges · Expand to view titles, issue dates, and links
+            </span>
+          </span>
+          <span className="shrink-0 rounded-md border border-[var(--theme-border)] px-3 py-1 font-mono text-sm text-[var(--theme-primary)] group-open:hidden">
+            + View
+          </span>
+          <span className="hidden shrink-0 rounded-md border border-[var(--theme-border)] px-3 py-1 font-mono text-sm text-[var(--theme-primary)] group-open:inline">
+            − Hide
+          </span>
+        </summary>
+        <div className="grid gap-3 border-t border-[var(--theme-border)] p-5 sm:grid-cols-2 lg:grid-cols-3">
+          {courses.map((course) => (
+            <article
+              key={course.link}
+              className="flex flex-col justify-between gap-4 rounded-lg border border-[var(--theme-border)] bg-[var(--theme-bg-secondary)] p-4"
             >
-              View badge →
-            </a>
-          </article>
-        ))}
-      </div>
-    </details>
+              <div>
+                <h3 className="font-semibold text-[var(--theme-text)]">{course.title}</h3>
+                <p className="mt-2 text-sm text-[var(--theme-text-muted)]">
+                  Issued by Google Cloud Skills Boost · {course.date}
+                </p>
+              </div>
+              <a
+                href={course.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-fit text-sm font-medium text-[var(--theme-primary)] hover:underline"
+              >
+                View badge →
+              </a>
+            </article>
+          ))}
+        </div>
+      </details>
+    </div>
   );
 }

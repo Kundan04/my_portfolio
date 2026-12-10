@@ -40,7 +40,7 @@ export default function Experience() {
           icon: <FaBolt className="text-[var(--theme-secondary)]" />,
           items: [
             { text: "Completed the organization's Agentic AI program: build, orchestrate, and evaluate", metric: null },
-            { text: "Completed Google Cloud Associate Cloud Engineer learning activities; pursuing LangChain Agent Engineer certification", metric: null },
+            { text: "Earned the Google Cloud Associate Cloud Engineer certification; pursuing LangChain Agent Engineer certification", metric: null },
           ],
         },
       ],
